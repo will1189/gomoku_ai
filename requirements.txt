@@ -1,0 +1,5 @@
+torch>=2.0.0
+numpy>=1.24.0
+
+# Optional: for AMD/Intel/NVIDIA GPUs on Windows via DirectML
+# torch-directml
